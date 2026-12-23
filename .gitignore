@@ -1,0 +1,24 @@
+# --- Docs I don't want published ---
+SETUP.md
+
+# --- Python virtual environment ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# --- Secrets & data (never commit) ---
+.env
+*.env
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+
+# --- Editor / IDE ---
+.idea/
+.vscode/
+
+# --- OS cruft ---
+.DS_Store
+Thumbs.db
