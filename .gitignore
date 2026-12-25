@@ -1,5 +1,5 @@
-# --- Docs I don't want published ---
-SETUP.md
+# --- Private files I don't want published ---
+/ignore/
 
 # --- Python virtual environment ---
 .venv/
